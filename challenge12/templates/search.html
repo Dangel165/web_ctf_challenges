@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>상품 검색</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0a0a0a;color:#ccc;margin:0;padding:30px}
+.container{max-width:700px;margin:0 auto}
+h2{color:#ff6b35}
+.search-box{display:flex;gap:10px;margin-bottom:20px}
+input{flex:1;padding:10px;background:#1a1a1a;border:1px solid #333;color:#ccc;border-radius:5px}
+button{padding:10px 20px;background:#ff6b35;color:#000;border:none;border-radius:5px;cursor:pointer;font-weight:bold}
+.waf-block{background:#1a0000;border:1px solid #ff0000;color:#ff4444;padding:15px;border-radius:5px;margin:15px 0}
+.result{background:#1a1a1a;border:1px solid #333;padding:15px;border-radius:5px;margin:10px 0}
+.error{background:#1a1a00;border:1px solid #ffff00;color:#ffff88;padding:15px;border-radius:5px;margin:15px 0;font-family:monospace}
+.badge{background:#1a1a1a;border:1px solid #ff6b35;color:#ff6b35;padding:3px 8px;border-radius:3px;font-size:11px}
+</style></head>
+<body>
+<div class="container">
+<h2>상품 검색 <span class="badge">WAF Active</span></h2>
+<form method="GET">
+<div class="search-box">
+<input type="text" name="q" value="{{ keyword }}" placeholder="상품명 검색...">
+<button type="submit">검색</button>
+</div>
+</form>
+
+{% if waf_blocked %}
+<div class="waf-block">
+차단됨: 보안 필터에 의해 요청이 차단되었습니다.
+</div>
+{% elif error %}
+<div class="error">오류: {{ error }}</div>
+{% elif results %}
+{% for r in results %}
+<div class="result">
+<strong>{{ r.name }}</strong> - {{ r.price }}원 ({{ r.category }})
+</div>
+{% endfor %}
+{% elif keyword %}
+<p>검색 결과가 없습니다.</p>
+{% endif %}
+</div>
+</body></html>

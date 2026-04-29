@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>파일 내용</title>
+<style>
+body{font-family:Arial,sans-serif;background:#1a1a2e;color:#eee;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.box{background:#16213e;padding:40px;border-radius:10px;width:500px}
+h2{color:#e94560}
+.content{background:#0f3460;padding:20px;border-radius:5px;font-family:monospace;font-size:18px;color:#00ff88;word-break:break-all}
+.path{color:#888;font-size:12px;margin-bottom:10px}
+</style></head>
+<body>
+<div class="box">
+<h2>기밀 파일 내용</h2>
+<p class="path">경로: {{ path }}</p>
+<div class="content">{{ content }}</div>
+</div>
+</body></html>

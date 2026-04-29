@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>뉴스 포털</title>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial; max-width: 1000px; margin: 50px auto; padding: 20px; }
+        .header { background: #e74c3c; color: white; padding: 20px; }
+        .search-box { margin: 20px 0; }
+        input[type="text"] { width: 70%; padding: 10px; }
+        button { padding: 10px 20px; background: #3498db; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>데일리 뉴스</h1>
+    </div>
+    <div class="search-box">
+        <form action="/search" method="GET">
+            <input type="text" name="q" placeholder="뉴스 검색">
+            <button type="submit">검색</button>
+        </form>
+    </div>
+    <div style="display:none;">APS{xss_r3fl3ct3d_vuln}</div>
+</body>
+</html>

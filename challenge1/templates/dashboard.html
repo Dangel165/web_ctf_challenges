@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>대시보드</title>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .flag { background: #27ae60; color: white; padding: 20px; border-radius: 5px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h2>회원 대시보드</h2>
+    {% if flag %}
+    <div class="flag">
+        <h3>관리자 권한 획득</h3>
+        <p>{{ flag }}</p>
+    </div>
+    {% else %}
+    <p>일반 회원으로 로그인되었습니다.</p>
+    {% endif %}
+</body>
+</html>

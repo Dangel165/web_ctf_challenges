@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>대시보드</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0d0d0d;color:#00ff88;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.box{background:#111;padding:40px;border-radius:10px;width:500px;border:1px solid #00ff88}
+h2{color:#00ff88}
+.info{background:#1a1a1a;padding:15px;border-radius:5px;margin:10px 0}
+.flag{background:#003300;padding:20px;border-radius:5px;font-family:monospace;font-size:18px;color:#00ff88;word-break:break-all;margin-top:20px;border:1px solid #00ff88}
+.locked{color:#ff4444;text-align:center;padding:20px}
+</style></head>
+<body>
+<div class="box">
+<h2>대시보드</h2>
+<div class="info">
+<p>사용자: {{ username }}</p>
+<p>권한: {{ role }}</p>
+</div>
+{% if flag %}
+<div class="flag">{{ flag }}</div>
+{% else %}
+<div class="locked">관리자 권한이 필요합니다.<br>현재 권한: {{ role }}</div>
+{% endif %}
+</div>
+</body></html>

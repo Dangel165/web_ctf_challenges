@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>웹 프록시</title>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .header { background: #8e44ad; color: white; padding: 20px; }
+        input { padding: 10px; width: 500px; }
+        button { padding: 10px 20px; background: #9b59b6; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>웹 프록시 서비스</h1>
+    </div>
+    <form action="/fetch" method="POST">
+        <input type="text" name="url" placeholder="URL 입력">
+        <button type="submit">가져오기</button>
+    </form>
+</body>
+</html>

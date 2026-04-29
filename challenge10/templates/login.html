@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>로그인</title>
+<style>
+body{font-family:Arial,sans-serif;background:#1a1a2e;color:#eee;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.box{background:#16213e;padding:40px;border-radius:10px;width:350px}
+h2{color:#e94560;text-align:center}
+input{width:100%;padding:10px;margin:8px 0;background:#0f3460;border:1px solid #e94560;color:#eee;border-radius:5px;box-sizing:border-box}
+button{width:100%;padding:12px;background:#e94560;color:#fff;border:none;border-radius:5px;cursor:pointer;font-size:16px;margin-top:10px}
+.error{color:#ff6b6b;text-align:center;margin-top:10px}
+</style></head>
+<body>
+<div class="box">
+<h2>로그인</h2>
+<form method="POST">
+<input type="text" name="username" placeholder="사용자명" required>
+<input type="password" name="password" placeholder="비밀번호" required>
+<button type="submit">로그인</button>
+</form>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+</div>
+</body></html>

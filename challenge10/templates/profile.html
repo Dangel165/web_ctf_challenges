@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>프로필</title>
+<style>
+body{font-family:Arial,sans-serif;background:#1a1a2e;color:#eee;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.box{background:#16213e;padding:40px;border-radius:10px;width:400px}
+h2{color:#e94560}
+.info{background:#0f3460;padding:15px;border-radius:5px;margin:10px 0}
+a{color:#e94560;text-decoration:none}
+.btn{display:inline-block;background:#e94560;color:#fff;padding:10px 20px;border-radius:5px;margin-top:15px}
+</style></head>
+<body>
+<div class="box">
+<h2>사용자 프로필</h2>
+<div class="info">
+<p>사용자명: {{ user.username }}</p>
+<p>권한: {{ user.role }}</p>
+</div>
+{% if user.role == 'admin' %}
+<a href="/read_file" class="btn">기밀 파일 열람</a>
+{% else %}
+<p>일반 사용자는 기밀 파일에 접근할 수 없습니다.</p>
+{% endif %}
+</div>
+</body></html>

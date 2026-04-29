@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>XML 파서</title>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .header { background: #c0392b; color: white; padding: 20px; }
+        textarea { width: 100%; height: 200px; padding: 10px; }
+        button { padding: 10px 20px; background: #e74c3c; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>XML 데이터 파서</h1>
+    </div>
+    <form action="/parse" method="POST">
+        <textarea name="xml" placeholder="XML 데이터 입력"></textarea>
+        <br>
+        <button type="submit">파싱</button>
+    </form>
+</body>
+</html>
