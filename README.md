@@ -45,29 +45,6 @@ cd challenge1
 python3 app.py
 ```
 
----
-
-## Challenge 1: SQL Injection 풀이
-
-### 빠른 시작
-1. `challenge1` 폴더로 이동
-2. `run.bat` (Windows) 또는 `./run.sh` (Mac/Linux) 실행
-3. `http://localhost:5001` 접속
-4. 로그인 페이지에서 SQL Injection 페이로드 입력
-
-### 플래그 획득 방법
-
-**가장 간단한 방법:**
-```
-아이디: admin' --
-비밀번호: (아무거나)
-```
-
-**상세 가이드:**
-- `challenge1/DETAILED_GUIDE.md` 참고
-- 3가지 SQL Injection 기법 설명
-- 단계별 플래그 획득 방법
-
 ### 다른 챌린지 실행
 
 ```bash
